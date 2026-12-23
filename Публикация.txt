@@ -1,0 +1,31 @@
+Для General Description выберите Markdown. В General-Description.md все иллюстрации открываются локально. Перед публикацией замените пути media/... и config/... на прямые доступные по HTTPS ссылки на загруженные файлы. Сохраните расширение GIF для анимаций. Проверьте предпросмотр.
+
+Paste.md — тот же текст для вставки без локальных ссылок.
+
+Для двух вставок 2_throw_cut.gif используйте одну и ту же ссылку.
+
+Порядок файлов
+media/for_title_full.png
+media/2_throw_cut.gif
+config/conf_1.png
+config/conf_2.png
+config/conf_3.png
+config/conf_4.png
+config/conf_5.png
+media/1_main_cut.jpeg
+media/cut_gameplay.gif
+media/3_cut.jpeg
+media/2_throw_cut.gif
+media/4_block_cut.gif
+media/5_block_draw.gif
+media/6_craft_and_customization.png
+media/7_craft_and_customization.gif
+media/8_customisation_owerview.gif
+media/9_spin_saber.jpeg
+media/10_cybers.png
+media/11_force_grab.png
+media/12_force_l_1.png
+media/13_force_l_2.png
+media/book_blue.png
+
+В папке full лежат более крупные варианты GIF cut_gameplay, 4 и 5. Они заменяют одноимённые файлы в media при необходимости.
