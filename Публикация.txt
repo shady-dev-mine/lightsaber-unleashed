@@ -23,6 +23,7 @@ media/7_craft_and_customization.gif
 media/8_customisation_owerview.gif
 media/9_spin_saber.jpeg
 media/10_cybers.png
+media/11_0_force.png
 media/11_force_grab.png
 media/12_force_l_1.png
 media/13_force_l_2.png

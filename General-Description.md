@@ -1,6 +1,6 @@
 ![Lightsaber — spinning blades](media/for_title_full.png)
 
-**Lightsaber Unleashed** brings custom lightsabers and five Force abilities to Minecraft. Hunt for kyber crystals, build a blade at the workbench, then throw it through a mob and call it back to your hand.
+**Lightsaber Unleashed** brings the true power of a lightsaber to Minecraft, going far beyond a simple glowing sword. Slice enemies in half, cut through any armor, melt through blocks, deflect projectiles, and throw your saber before calling it back with the Force. Discover rare Kyber crystals, customize every part of your weapon, and wield a lightsaber as powerful, versatile, and dangerous as it was always meant to be.
 
 ![A thrown lightsaber slices through a mob](media/2_throw_cut.gif)
 
@@ -127,7 +127,11 @@ Watch for sparks in underground clusters. Only **7%** of naturally generated clu
 
 # Master the Force
 
-Press **K** to equip four of five abilities. Lift a creeper with **Force Grip**, grab a crowd with **Multi-Grip**, or send them flying with **Force Push**.
+Press **K** and drag up to four powers from the left panel into the slots on the right. Use the key beside each slot to activate its power.
+
+![Force abilities and their assigned keys](media/11_0_force.png)
+
+Lift a creeper with **Force Grip**, grab a crowd with **Multi-Grip**, or send them flying with **Force Push**.
 
 ![Force Grip lifts a creeper at night](media/11_force_grab.png)
 
